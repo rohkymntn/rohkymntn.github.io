@@ -23,7 +23,7 @@ from agentic_rf.solver.mom.gmsh_mesher import mesh_sphere
 from agentic_rf.solver.analytical import AnalyticalSolver
 import scipy.linalg as sla
 
-CLAY, INK, MUTED, GREEN, LINE, PAPER = "#BE5B3A", "#23211B", "#807A6B", "#4F7F5B", "#E2DCCC", "#FBF9F3"
+CLAY, INK, MUTED, GREEN, LINE, PAPER = "#BE5B3A", "#23211B", "#807A6B", "#4F7F5B", "#E2DCCC", "#FFFFFF"
 plt.rcParams.update({
     "figure.facecolor": PAPER, "axes.facecolor": PAPER, "savefig.facecolor": PAPER,
     "axes.edgecolor": MUTED, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,

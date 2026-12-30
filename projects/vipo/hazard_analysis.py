@@ -5,7 +5,7 @@ import numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 OUT = str(__import__('pathlib').Path(__file__).resolve().parent)
-CLAY, INK, MUTED, GREEN, LINE, PAPER = "#BE5B3A", "#23211B", "#807A6B", "#4F7F5B", "#E2DCCC", "#FBF9F3"
+CLAY, INK, MUTED, GREEN, LINE, PAPER = "#BE5B3A", "#23211B", "#807A6B", "#4F7F5B", "#E2DCCC", "#FFFFFF"
 BLUE = "#1f3fd0"
 plt.rcParams.update({"figure.facecolor": PAPER, "axes.facecolor": PAPER, "savefig.facecolor": PAPER, "axes.edgecolor": MUTED,
     "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK, "text.color": INK, "axes.grid": True, "grid.color": LINE,
